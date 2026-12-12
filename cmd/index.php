@@ -1,3 +1,3 @@
 <?php
 
-echso "Hola desde La Paz Bolivia";
+echo "Hola desde La Paz Bolivia";
